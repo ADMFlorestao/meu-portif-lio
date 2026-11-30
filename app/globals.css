@@ -131,3 +131,10 @@
 .orbit-screen{top:50%;border-radius:16px;clip-path:inset(0 round 16px)}
 .orbit-screen-media,.orbit-frame{border-radius:inherit}
 @media(max-width:600px){.orbit-viewport{aspect-ratio:16/11;margin-bottom:24px}}
+
+/* Navigation and redirect actions need comfortable reading and hit areas. */
+.site-header .header-inner>nav{font-size:1.125rem}
+.site-header .header-inner>nav a{display:inline-flex;align-items:center;min-height:44px}
+.header-cta,.mobile-menu a,.orbit-details>a,.footer-links{font-size:1rem}
+.orbit-details>a,.footer-links a{display:inline-flex;align-items:center;min-height:44px}
+.footer-links{flex-wrap:wrap}
