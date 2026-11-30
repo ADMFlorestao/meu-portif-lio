@@ -101,3 +101,27 @@
 .orbit-screen{cursor:grab}
 .orbit-frame img{-webkit-user-drag:none;user-select:none}
 .orbit-viewport:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+/* Project cases: readable detail, full screenshots and sector-specific outcomes. */
+.project-row-media img{object-fit:contain}
+.case-details{padding-block:80px;display:grid;gap:64px}
+.case-details h2{margin:0 0 24px;font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.2;letter-spacing:-.025em}
+.case-details p,.case-details li,.case-details dd{color:var(--muted);line-height:1.7}
+.case-details p{max-width:68ch;margin:0}
+.case-overview,.case-data{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}
+.case-workflow ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin:0;padding-left:24px}
+.case-workflow li{padding-left:8px}
+.case-workflow li::marker{color:var(--accent);font-weight:700}
+.case-data ul{margin:0;padding-left:20px}
+.case-data li+li{margin-top:10px}
+.case-sectors dl{margin:0}
+.case-sectors dl>div{display:grid;grid-template-columns:minmax(180px,.65fr) 1.35fr;gap:36px;padding:24px 0;border-top:1px solid var(--line)}
+.case-sectors dt{font-size:1.05rem;font-weight:700}
+.case-sectors dd{margin:0;max-width:68ch}
+.case-features ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 40px;list-style:none;margin:0;padding:0}
+.case-features li{display:flex;align-items:flex-start;gap:12px}
+.case-features svg{flex-shrink:0;color:var(--accent);margin-top:5px}
+.case-details .technology-block{padding-top:32px}
+.case-secondary-media{margin-bottom:64px}
+@media(max-width:900px){.case-overview,.case-data{grid-template-columns:1fr;gap:36px}.case-workflow ol{grid-template-columns:1fr;gap:20px}.case-sectors dl>div{grid-template-columns:1fr;gap:10px}}
+@media(max-width:600px){.case-details{gap:44px;padding-block:56px}.case-features ul{grid-template-columns:1fr}.case-details h2{margin-bottom:18px}}

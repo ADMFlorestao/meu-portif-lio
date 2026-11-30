@@ -1,10 +1,473 @@
 export type ProjectCategory = "Sistemas web" | "Mobile" | "Documentos" | "Automação e dados";
-export type Project = { projectCategory: ProjectCategory; usefulFor: string; benefits: string[]; slug: string; name: string; fullName: string; category: string; shortDescription: string; overview: string; image: string; imageAlt: string; catalogImage?: string; catalogImageAlt?: string; gallery?: { src: string; alt: string }[]; technologies: string[]; capabilities: string[] };
+export type Project = {
+ projectCategory: ProjectCategory; usefulFor: string; benefits: string[];
+ slug: string; name: string; fullName: string; category: string;
+ shortDescription: string; overview: string; image: string; imageAlt: string;
+ catalogImage?: string; catalogImageAlt?: string; gallery?: { src: string; alt: string }[];
+ technologies: string[]; capabilities: string[];
+ challenge: string; dataInputs: string[]; deliverables: string[]; workflow: string[];
+ sectorBenefits: { sector: string; benefit: string }[];
+};
 export const projects: Project[] = [
-  { projectCategory: "Sistemas web", usefulFor: "Operações com reservatórios, medições físicas e controle entre unidades.", benefits: ["Centraliza medições", "Facilita conciliações", "Preserva o histórico operacional"], slug: "mira", name: "M.I.R.A.", fullName: "Monitoramento Integrado de Reservatórios e Ajustes", category: "Sistema Web Empresarial / Full Stack", shortDescription: "Monitoramento, conciliação e análise operacional em uma plataforma multiunidade.", overview: "Uma aplicação empresarial para organizar medições físicas, conversões volumétricas, históricos e análises operacionais com controle de acesso.", image: "/images/projects/mira-reservatorios-demo.png", imageAlt: "Painel demonstrativo de reservatórios do M.I.R.A.", technologies: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma"], capabilities: ["Operação multiunidade", "Controle de acesso", "Medições físicas", "Tabelas volumétricas", "Conciliação", "Históricos", "Dashboards e gráficos"] },
-  { projectCategory: "Mobile", usefulFor: "Equipes que registram entregas e evidências em campo e acompanham o processo na gestão.", benefits: ["Simplifica registros", "Centraliza evidências", "Aproxima campo e administração"], slug: "recebe", name: "R.E.C.E.B.E.", fullName: "Registro Eletrônico de Controle de Entregas, Bens e Evidências", category: "Sistema Web/Mobile personalizado", shortDescription: "Registro e acompanhamento de recebimentos com uma experiência direta em campo.", overview: "Uma solução responsiva criada para simplificar registros administrativos, centralizar evidências e facilitar o acompanhamento entre campo e gestão.", image: "/images/projects/recebe-mobile-demo.png", imageAlt: "Tela mobile demonstrativa do R.E.C.E.B.E.", technologies: ["Web responsiva", "Experiência mobile", "Fluxos administrativos"], capabilities: ["Registro em campo", "Recebimentos fiscais", "Acompanhamento de aprovações", "Organização por lotes", "Relatórios"] },
-  { projectCategory: "Documentos", usefulFor: "Rotinas administrativas com grande volume de documentos para conferir e organizar.", benefits: ["Reduz trabalho manual", "Orienta a conferência", "Padroniza a organização"], slug: "prisma", name: "P.R.I.S.M.A.", fullName: "Organização Inteligente de Documentos", category: "Automação e processamento de documentos", shortDescription: "Processamento, conferência e organização de documentos em rotinas guiadas.", overview: "Uma ferramenta focada em reduzir o trabalho manual na organização documental, conduzindo o usuário por rotinas específicas de processamento e conferência.", image: "/images/projects/prisma-area-trabalho.png", imageAlt: "Área de trabalho administrativa do PRISMA em ambiente de homologação", gallery: [{ src: "/images/projects/prisma-login.png", alt: "Tela de acesso ao PRISMA com identidade visual de prisma e espectro de cores" }], technologies: ["Processamento de documentos", "Aplicativo Windows", "Automação"], capabilities: ["Recibos de salários", "Adiantamentos salariais", "Conferência antes do download", "Organização automatizada"] },
-  { projectCategory: "Automação e dados", usefulFor: "Processos repetitivos com navegador, arquivos, dados e relatórios recorrentes.", benefits: ["Automatiza etapas repetitivas", "Organiza históricos", "Gera relatórios consistentes"], slug: "isa", name: "I.S.A.", fullName: "Inteligência e Automação de Processos", category: "RPA / Automação empresarial", shortDescription: "Rotinas programadas para coleta, processamento e geração de relatórios.", overview: "Um conjunto de competências e soluções voltado à automação de navegador, leitura de documentos, tratamento de dados e criação de históricos e relatórios.", image: "/images/projects/analise-relatorios.jpeg", imageAlt: "Painel para análise de relatórios tabelados", catalogImage: "/images/projects/isa-automacao-processos.png", catalogImageAlt: "Interface do projeto I.S.A. para automação de processos", technologies: ["Python", "Playwright", "OCR", "Tesseract", "OpenCV", "Pandas", "OpenPyXL", "PDF"], capabilities: ["Automação de navegador", "Coleta de dados", "Processamento de arquivos", "Históricos", "Relatórios automáticos", "Rotinas programadas"] },
-  { projectCategory: "Sistemas web", usefulFor: "Operações que registram recebimentos, depósitos e fechamentos diários.", benefits: ["Organiza movimentações", "Apoia o fechamento diário", "Consolida relatórios"], slug: "caixa-banhos", name: "Controle de Caixa", fullName: "Registro de caixa para sistema de banhos automatizados", category: "Sistema Web Operacional", shortDescription: "Registro de recebimentos, depósitos e relatórios para uma operação de banhos automatizados.", overview: "Uma interface web para apoiar o fechamento diário, organizar movimentações de caixa e consolidar relatórios da operação.", image: "/images/projects/sistema-caixa-banhos-demo.png", imageAlt: "Sistema demonstrativo de registro de caixa", technologies: ["Sistema web", "Interface responsiva", "Relatórios"], capabilities: ["Registro de banhos", "Controle de depósitos", "Histórico de movimentações", "Consolidação de relatórios"] },
-  { projectCategory: "Automação e dados", usefulFor: "Gestores que transformam arquivos tabulares em uma leitura operacional clara.", benefits: ["Resume o período", "Agrupa informações", "Facilita a análise gerencial"], slug: "analise-relatorios", name: "Análise de Relatórios", fullName: "Análise e apresentação de relatórios tabelados", category: "Sistema Web de Dados", shortDescription: "Importação e apresentação detalhada de relatórios tabelados básicos.", overview: "Uma ferramenta web para transformar relatórios tabulares em uma visão gerencial clara, com processamento local e exploração das informações.", image: "/images/projects/analise-relatorios.jpeg", imageAlt: "Painel vazio de análise de vendas", technologies: ["Sistema web", "Processamento local", "Visualização de dados"], capabilities: ["Importação de CSV", "Resumo do período", "Agrupamento de informações", "Apresentação de indicadores"] },
+  {
+    "projectCategory": "Sistemas web",
+    "usefulFor": "Operações com reservatórios, medições físicas e controle entre unidades.",
+    "benefits": [
+      "Centraliza medições",
+      "Facilita conciliações",
+      "Preserva o histórico operacional"
+    ],
+    "slug": "mira",
+    "name": "M.I.R.A.",
+    "fullName": "Gestão operacional do armazenamento de combustível",
+    "category": "Sistema Web Empresarial / Full Stack",
+    "shortDescription": "Transforma medições físicas em informações sobre os reservatórios. O histórico e a visualização por unidade apoiam a conferência dos volumes e a identificação de diferenças que precisam de análise.",
+    "overview": "Ambiente de gestão operacional para armazenamento de combustível, alimentado por medições manuais. Centraliza os dados dos reservatórios e permite acompanhar a operação sem depender de uma sonda eletrônica.",
+    "image": "/images/demos/home-2026-11/mira-2.jpg",
+    "imageAlt": "Área de trabalho do M.I.R.A.",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Prisma"
+    ],
+    "capabilities": [
+      "Operação multiunidade",
+      "Controle de acesso",
+      "Medições físicas",
+      "Tabelas volumétricas",
+      "Conciliação",
+      "Históricos",
+      "Dashboards e gráficos"
+    ],
+    "gallery": [
+      {
+        "src": "/images/demos/home-2026-11/mira-1.jpg",
+        "alt": "Tela inicial do M.I.R.A."
+      }
+    ],
+    "challenge": "Medições dispersas dificultam conferir volumes e acompanhar a evolução dos reservatórios entre unidades.",
+    "dataInputs": [
+      "Medições manuais dos tanques",
+      "Tabelas volumétricas e capacidades",
+      "Registros de entradas e histórico por unidade"
+    ],
+    "deliverables": [
+      "Volumes por reservatório",
+      "Histórico de medições e diferenças",
+      "Gráficos de acompanhamento operacional"
+    ],
+    "workflow": [
+      "Registrar as medições físicas dos reservatórios.",
+      "Relacionar as leituras às tabelas volumétricas e aos históricos.",
+      "Acompanhar os volumes no painel e investigar diferenças."
+    ],
+    "sectorBenefits": [
+      {
+        "sector": "Operação e estoque",
+        "benefit": "Centraliza as leituras e facilita a conferência do combustível armazenado."
+      },
+      {
+        "sector": "Gestão de unidades",
+        "benefit": "Permite consultar históricos e acompanhar cada unidade com critérios comuns."
+      },
+      {
+        "sector": "Controle operacional",
+        "benefit": "Apoia a investigação de diferenças de volume com dados consultáveis."
+      }
+    ]
+  },
+  {
+    "projectCategory": "Mobile",
+    "usefulFor": "Equipes que registram entregas e evidências em campo e acompanham o processo na gestão.",
+    "benefits": [
+      "Simplifica registros",
+      "Centraliza evidências",
+      "Aproxima campo e administração"
+    ],
+    "slug": "recebe",
+    "name": "R.E.C.E.B.E.",
+    "fullName": "Controle de estoque e recebimento de mercadorias",
+    "category": "Sistema Web/Mobile personalizado",
+    "shortDescription": "Concentra registros e evidências em uma experiência web e mobile. A equipe acompanha recebimentos em campo e aprovações, enquanto a administração consulta os relatórios de forma centralizada.",
+    "overview": "Controle de estoque e recebimento de mercadorias, materiais e outros itens. Aproxima o registro em campo da conferência administrativa, com organização por lotes e acompanhamento dos recebimentos.",
+    "image": "/images/demos/home-2026-11/recebe-2.jpg",
+    "imageAlt": "Área de trabalho do R.E.C.E.B.E.",
+    "technologies": [
+      "Web responsiva",
+      "Experiência mobile",
+      "Fluxos administrativos"
+    ],
+    "capabilities": [
+      "Registro em campo",
+      "Recebimentos fiscais",
+      "Acompanhamento de aprovações",
+      "Organização por lotes",
+      "Relatórios"
+    ],
+    "gallery": [
+      {
+        "src": "/images/demos/home-2026-11/recebe-1.jpg",
+        "alt": "Tela inicial do R.E.C.E.B.E."
+      }
+    ],
+    "challenge": "Registros espalhados entre mensagens e documentos dificultam saber o que chegou, o que depende de conferência e onde estão as evidências.",
+    "dataInputs": [
+      "Registros de recebimento",
+      "Documentos fiscais, fornecedores e lotes",
+      "Evidências e situação da conferência"
+    ],
+    "deliverables": [
+      "Histórico de recebimentos por lote",
+      "Relatórios administrativos",
+      "Consulta da situação das aprovações"
+    ],
+    "workflow": [
+      "Registrar a chegada de mercadorias e materiais em campo.",
+      "Organizar documentos e evidências por recebimento e lote.",
+      "Conferir as informações e acompanhar os relatórios."
+    ],
+    "sectorBenefits": [
+      {
+        "sector": "Estoque e almoxarifado",
+        "benefit": "Facilita localizar registros de entrada e acompanhar a chegada de materiais."
+      },
+      {
+        "sector": "Compras e suprimentos",
+        "benefit": "Apoia a conferência de entregas e o esclarecimento de pendências com fornecedores."
+      },
+      {
+        "sector": "Administrativo",
+        "benefit": "Reúne evidências e relatórios, reduzindo a busca por informações em conversas separadas."
+      }
+    ]
+  },
+  {
+    "projectCategory": "Documentos",
+    "usefulFor": "Áreas que precisam organizar, guardar e localizar documentos digitais com critérios comuns e permissões de acesso.",
+    "benefits": [
+      "Organiza o arquivo digital",
+      "Facilita localizar documentos",
+      "Padroniza as pastas"
+    ],
+    "slug": "prisma",
+    "name": "P.R.I.S.M.A.",
+    "fullName": "Gerenciamento de arquivo digital e dados em nuvem",
+    "category": "Automação e processamento de documentos",
+    "shortDescription": "Reúne o arquivo digital em um ambiente de trabalho organizado. O mapa de pastas, a busca e a guarda de documentos ajudam a manter uma estrutura comum entre empresas, áreas e equipes.",
+    "overview": "Gerenciador de arquivo digital e banco de dados em nuvem. Organiza a entrada, a guarda e a localização dos documentos em uma estrutura de pastas, com acesso conforme as permissões de cada usuário.",
+    "image": "/images/demos/home-2026-11/prisma-2.jpg",
+    "imageAlt": "Área de trabalho do P.R.I.S.M.A.",
+    "gallery": [
+      {
+        "src": "/images/demos/home-2026-11/prisma-1.jpg",
+        "alt": "Tela inicial do P.R.I.S.M.A."
+      }
+    ],
+    "technologies": [
+      "Aplicação web",
+      "Arquivo digital",
+      "Banco de dados em nuvem",
+      "Permissões de acesso"
+    ],
+    "capabilities": [
+      "Busca de documentos",
+      "Guarda de documentos",
+      "Mapa de pastas",
+      "Estrutura por empresas e áreas",
+      "Acesso conforme permissões"
+    ],
+    "challenge": "Arquivos espalhados e pastas sem padrão dificultam localizar documentos e manter uma organização compartilhada entre setores.",
+    "dataInputs": [
+      "Documentos digitais",
+      "Estrutura de empresas, áreas e pastas",
+      "Usuários e permissões"
+    ],
+    "deliverables": [
+      "Arquivo digital organizado",
+      "Mapa visual de pastas",
+      "Consulta conforme as permissões do usuário"
+    ],
+    "workflow": [
+      "Definir a estrutura de organização e os acessos.",
+      "Guardar os documentos nas pastas correspondentes.",
+      "Localizar os arquivos pela busca ou pelo mapa de pastas."
+    ],
+    "sectorBenefits": [
+      {
+        "sector": "Recursos humanos",
+        "benefit": "Organiza documentos por assunto e rotina para consulta da equipe autorizada."
+      },
+      {
+        "sector": "Financeiro e contabilidade",
+        "benefit": "Oferece uma estrutura comum para guardar e localizar a documentação de cada área."
+      },
+      {
+        "sector": "Gestão administrativa",
+        "benefit": "Torna o arquivo menos dependente de pastas individuais e conhecimento informal."
+      }
+    ]
+  },
+  {
+    "projectCategory": "Automação e dados",
+    "usefulFor": "Processos repetitivos com navegador, arquivos, dados e relatórios recorrentes.",
+    "benefits": [
+      "Automatiza etapas repetitivas",
+      "Organiza históricos",
+      "Gera relatórios consistentes"
+    ],
+    "slug": "isa",
+    "name": "I.S.A.",
+    "fullName": "Inteligência e Automação de Processos",
+    "category": "RPA / Automação empresarial",
+    "shortDescription": "Rotinas programadas para coleta, processamento e geração de relatórios.",
+    "overview": "Um conjunto de competências e soluções voltado à automação de navegador, leitura de documentos, tratamento de dados e criação de históricos e relatórios.",
+    "image": "/images/projects/isa-automacao-processos.png",
+    "imageAlt": "Interface do projeto I.S.A. para automação de processos",
+    "catalogImage": "/images/projects/isa-automacao-processos.png",
+    "catalogImageAlt": "Interface do projeto I.S.A. para automação de processos",
+    "technologies": [
+      "Python",
+      "Playwright",
+      "OCR",
+      "Tesseract",
+      "OpenCV",
+      "Pandas",
+      "OpenPyXL",
+      "PDF"
+    ],
+    "capabilities": [
+      "Automação de navegador",
+      "Coleta de dados",
+      "Processamento de arquivos",
+      "Históricos",
+      "Relatórios automáticos",
+      "Rotinas programadas"
+    ],
+    "challenge": "Etapas repetidas de navegação, coleta e tratamento de arquivos consomem tempo e variam quando executadas manualmente.",
+    "dataInputs": [
+      "Informações coletadas em sistemas e páginas web",
+      "Documentos, PDFs e planilhas",
+      "Regras definidas para cada automação"
+    ],
+    "deliverables": [
+      "Arquivos e dados processados",
+      "Históricos das informações coletadas",
+      "Relatórios das rotinas automatizadas"
+    ],
+    "workflow": [
+      "Definir as fontes de informação e as regras do processo.",
+      "Executar as etapas de coleta, leitura e tratamento de arquivos.",
+      "Organizar os resultados e disponibilizar relatórios para conferência."
+    ],
+    "sectorBenefits": [
+      {
+        "sector": "Administrativo",
+        "benefit": "Reduz a repetição de tarefas de coleta e organização de arquivos."
+      },
+      {
+        "sector": "Financeiro e controles",
+        "benefit": "Apoia a preparação de dados e relatórios recorrentes com critérios definidos."
+      },
+      {
+        "sector": "Operação e gestão",
+        "benefit": "Facilita consultar históricos e receber informações organizadas para acompanhamento."
+      }
+    ]
+  },
+  {
+    "projectCategory": "Sistemas web",
+    "usefulFor": "Operações que registram recebimentos, depósitos e fechamentos diários.",
+    "benefits": [
+      "Organiza movimentações",
+      "Apoia o fechamento diário",
+      "Consolida relatórios"
+    ],
+    "slug": "caixa-banhos",
+    "name": "Controle de Caixa",
+    "fullName": "Registro de caixa para sistema de banhos automatizados",
+    "category": "Sistema Web Operacional",
+    "shortDescription": "Registro de recebimentos, depósitos e relatórios para uma operação de banhos automatizados.",
+    "overview": "Uma interface web para apoiar o fechamento diário, organizar movimentações de caixa e consolidar relatórios da operação.",
+    "image": "/images/projects/sistema-caixa-banhos-demo.png",
+    "imageAlt": "Sistema demonstrativo de registro de caixa",
+    "technologies": [
+      "Sistema web",
+      "Interface responsiva",
+      "Relatórios"
+    ],
+    "capabilities": [
+      "Registro de banhos",
+      "Controle de depósitos",
+      "Histórico de movimentações",
+      "Consolidação de relatórios"
+    ],
+    "challenge": "O fechamento diário exige reunir recebimentos, depósitos e registros de atendimento; informações dispersas dificultam a conferência.",
+    "dataInputs": [
+      "Registros de banhos e recebimentos",
+      "Depósitos e movimentações do caixa",
+      "Período de consulta"
+    ],
+    "deliverables": [
+      "Histórico de movimentações",
+      "Relatórios consolidados",
+      "Base para o fechamento diário"
+    ],
+    "workflow": [
+      "Registrar os atendimentos e recebimentos.",
+      "Organizar as movimentações e os depósitos do período.",
+      "Consultar os relatórios e conferir o fechamento."
+    ],
+    "sectorBenefits": [
+      {
+        "sector": "Atendimento e operação",
+        "benefit": "Padroniza o registro das movimentações da rotina de banhos automatizados."
+      },
+      {
+        "sector": "Caixa e financeiro",
+        "benefit": "Reúne informações para conferir recebimentos e depósitos."
+      },
+      {
+        "sector": "Gestão",
+        "benefit": "Permite consultar o histórico e acompanhar os registros em relatórios consolidados."
+      }
+    ]
+  },
+  {
+    "projectCategory": "Automação e dados",
+    "usefulFor": "Gestores comerciais e equipes que acompanham o desempenho de vendas por período e categoria.",
+    "benefits": [
+      "Organiza resultados por período",
+      "Facilita comparar categorias",
+      "Apoia o acompanhamento da equipe"
+    ],
+    "slug": "ranking",
+    "name": "RANKING",
+    "fullName": "Classificação e acompanhamento da equipe de vendas",
+    "category": "Gestão de desempenho comercial",
+    "shortDescription": "Conduz o envio e a conferência dos relatórios do período. Apresenta classificações em categorias como gasolina aditivada, lubrificantes, produtos automotivos, vendas totais e lucro bruto, além do resultado consolidado.",
+    "overview": "Classificação para equipe de vendas a partir de relatórios de vendas. Organiza os dados do período em rankings por categoria e apresenta o resultado final para acompanhamento da gestão.",
+    "image": "/images/demos/home-2026-11/ranking-2.jpg",
+    "imageAlt": "Área de trabalho do RANKING",
+    "technologies": [
+      "Aplicação web",
+      "Processamento de relatórios PDF",
+      "Classificação de vendas",
+      "Visualização de resultados"
+    ],
+    "capabilities": [
+      "Envio de relatórios PDF",
+      "Conferência dos dados do período",
+      "Rankings por categoria",
+      "Resultado final consolidado",
+      "Histórico de registros",
+      "Análise individual",
+      "Apresentação de resultados e exportação em PDF"
+    ],
+    "gallery": [
+      {
+        "src": "/images/demos/home-2026-11/ranking-1.jpg",
+        "alt": "Tela inicial do RANKING"
+      }
+    ],
+    "challenge": "Montar classificações a partir de vários relatórios exige consolidar informações e conferir se todos os dados pertencem ao mesmo período.",
+    "dataInputs": [
+      "Relatórios PDF de vendas do período",
+      "Dados das categorias avaliadas",
+      "Cadastro dos funcionários"
+    ],
+    "deliverables": [
+      "Rankings por categoria",
+      "Resultado final consolidado",
+      "Histórico e apresentações dos resultados"
+    ],
+    "workflow": [
+      "Enviar os relatórios PDF do período.",
+      "Conferir os dados e gerar as classificações por categoria.",
+      "Consultar o resultado final, apresentar à equipe e salvar no histórico."
+    ],
+    "sectorBenefits": [
+      {
+        "sector": "Gestão comercial",
+        "benefit": "Facilita comparar categorias e orientar conversas sobre os resultados do período."
+      },
+      {
+        "sector": "Liderança de equipes",
+        "benefit": "Oferece uma base organizada para acompanhamento individual e comunicação dos resultados."
+      },
+      {
+        "sector": "Equipe de vendas",
+        "benefit": "Torna mais clara a leitura das classificações e das categorias acompanhadas pela gestão."
+      }
+    ]
+  },
+  {
+    "slug": "auditors-eye",
+    "name": "Auditor’s Eye",
+    "fullName": "Conciliação bancária por análise de relatórios e extratos",
+    "projectCategory": "Automação e dados",
+    "category": "Conciliação financeira",
+    "overview": "Sistema de conciliação bancária por meio da análise de relatórios e extratos bancários. Compara os registros do caixa com os do banco e destaca correspondências, divergências e itens que precisam de revisão.",
+    "shortDescription": "Apresenta os registros lado a lado para apoiar a conferência. Situações como conferido, divergência, só no caixa, só no banco e possível correspondência direcionam a análise; sugestões de vínculo podem ser confirmadas ou rejeitadas pelo responsável.",
+    "usefulFor": "Equipes de caixa, financeiro e conferência que comparam movimentações registradas com extratos bancários.",
+    "benefits": [
+      "Destaca diferenças entre registros",
+      "Organiza a conferência financeira",
+      "Apoia a revisão das correspondências"
+    ],
+    "image": "/images/demos/home-2026-11/auditors-eye-2.jpg",
+    "imageAlt": "Conferência de transações e correspondências no Auditor’s Eye",
+    "gallery": [
+      {
+        "src": "/images/demos/home-2026-11/auditors-eye-1.jpg",
+        "alt": "Tela de acesso ao Auditor’s Eye"
+      }
+    ],
+    "technologies": [
+      "Aplicação web",
+      "Processamento no navegador",
+      "Análise de relatórios e extratos",
+      "Comparação de transações"
+    ],
+    "capabilities": [
+      "Comparação entre caixa e banco",
+      "Identificação de divergências",
+      "Filtros por situação e meio",
+      "Consulta de possíveis correspondências",
+      "Confirmação ou rejeição de vínculos",
+      "Processamento dos relatórios no navegador"
+    ],
+    "challenge": "A conferência linha a linha pode dificultar a identificação de valores diferentes, registros sem par e correspondências ambíguas.",
+    "dataInputs": [
+      "Relatórios do caixa",
+      "Extratos bancários",
+      "Valores, identificadores e meios de pagamento"
+    ],
+    "deliverables": [
+      "Transações classificadas por situação",
+      "Diferenças e registros sem correspondência",
+      "Comparação detalhada dos pares em revisão"
+    ],
+    "workflow": [
+      "Carregar os relatórios e extratos para comparação no navegador.",
+      "Examinar as situações identificadas e os registros sem correspondência.",
+      "Revisar os detalhes e confirmar ou rejeitar os vínculos sugeridos."
+    ],
+    "sectorBenefits": [
+      {
+        "sector": "Caixa e tesouraria",
+        "benefit": "Ajuda a localizar lançamentos sem par e diferenças antes de concluir a conferência."
+      },
+      {
+        "sector": "Financeiro",
+        "benefit": "Organiza as pendências para direcionar a análise às transações que exigem atenção."
+      },
+      {
+        "sector": "Controle e auditoria",
+        "benefit": "Facilita revisar os pares de registros ao apresentar os campos do caixa e do banco lado a lado."
+      }
+    ]
+  }
 ];

@@ -12,7 +12,7 @@ const demos: Demo[] = [
   {
     "name": "Auditor's Eye",
     "summary": "Sistema de conciliação bancária, por meio de análise de relatórios e extratos bancários.",
-    "href": "/projetos",
+    "href": "/projetos/auditors-eye",
     "slides": [
       {
         "src": "/images/demos/home-2026-11/auditors-eye-1.jpg",
@@ -72,7 +72,7 @@ const demos: Demo[] = [
   {
     "name": "RANKING",
     "summary": "Classificação para equipe de vendas a partir de relatórios de vendas.",
-    "href": "/projetos",
+    "href": "/projetos/ranking",
     "slides": [
       {
         "src": "/images/demos/home-2026-11/ranking-1.jpg",
