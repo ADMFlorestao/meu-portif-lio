@@ -125,3 +125,9 @@
 .case-secondary-media{margin-bottom:64px}
 @media(max-width:900px){.case-overview,.case-data{grid-template-columns:1fr;gap:36px}.case-workflow ol{grid-template-columns:1fr;gap:20px}.case-sectors dl>div{grid-template-columns:1fr;gap:10px}}
 @media(max-width:600px){.case-details{gap:44px;padding-block:56px}.case-features ul{grid-template-columns:1fr}.case-details h2{margin-bottom:18px}}
+
+/* Keep complete, rounded windows clear of the information bar at every width. */
+.orbit-viewport{height:auto;aspect-ratio:16/10;margin-bottom:28px}
+.orbit-screen{top:50%;border-radius:16px;clip-path:inset(0 round 16px)}
+.orbit-screen-media,.orbit-frame{border-radius:inherit}
+@media(max-width:600px){.orbit-viewport{aspect-ratio:16/11;margin-bottom:24px}}
