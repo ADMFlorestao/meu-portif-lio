@@ -86,3 +86,18 @@
 :where(#servicos,#contato,#sobre){scroll-margin-top:148px}
 @media(max-width:900px){.hero{min-height:auto}}
 @media(max-width:600px){.header-inner{height:112px}.brand-logo{width:174px;height:96px}.footer-logo{width:240px;height:144px}:where(#servicos,#contato,#sobre){scroll-margin-top:128px}}
+
+/* Home screenshots: consistent frames, full windows and original-resolution images. */
+.orbit-screen{height:auto;aspect-ratio:16/10}
+.orbit-frame,.orbit-frame.is-visible{transform:none;transition:opacity 1.25s ease}
+.orbit-frame img{object-fit:contain;object-position:center;image-rendering:auto}
+.orbit-details{min-height:160px;align-items:center}
+.orbit-details p{font-size:.95rem;line-height:1.5;margin:0}
+@media(max-width:600px){.orbit-screen{height:auto;aspect-ratio:16/10}.orbit-details{min-height:205px;align-content:center;gap:8px}.orbit-details p{font-size:.9rem;line-height:1.5}}
+@media(prefers-reduced-motion:reduce){.orbit-frame{transition:none}}
+
+.orbit-viewport{touch-action:pan-y pinch-zoom;cursor:grab;user-select:none}
+.orbit-viewport:active,.orbit-screen:active{cursor:grabbing}
+.orbit-screen{cursor:grab}
+.orbit-frame img{-webkit-user-drag:none;user-select:none}
+.orbit-viewport:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
