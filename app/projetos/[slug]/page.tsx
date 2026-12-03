@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import ProjectGallery from "@/components/project-gallery";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check } from "lucide-react";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -27,9 +27,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       <p className="eyebrow">{project.category}</p>
       <h1>{project.name}</h1><h2>{project.fullName}</h2><p>{project.overview}</p>
     </section>
-    <section className="case-media shell">
-      <Image src={project.image} alt={project.imageAlt} fill priority unoptimized={project.image.includes("home-2026-11")} sizes="(max-width: 1439px) 100vw, 1560px" />
-    </section>
+    <ProjectGallery key={project.slug} name={project.name} frames={[{ src: project.image, alt: project.imageAlt }, ...(project.gallery ?? [])]} />
     <div className="case-details shell">
       <section className="case-overview" aria-label="Desafio e solução">
         <div><h2>O desafio</h2><p>{project.challenge}</p></div>
@@ -52,9 +50,6 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <div>{project.technologies.map(item => <span key={item}>{item}</span>)}</div>
       </section>
     </div>
-    {project.gallery?.map(frame => <section className="case-media case-secondary-media shell" key={frame.src} style={frame.width && frame.height ? { height: "auto", aspectRatio: `${frame.width} / ${frame.height}` } : undefined}>
-      <Image src={frame.src} alt={frame.alt} fill unoptimized={frame.src.includes("home-2026-11") || frame.src.startsWith("/images/projects/prisma/")} sizes="(max-width: 1439px) 100vw, 1560px" />
-    </section>)}
     <Link className="next-project shell" href={`/projetos/${next.slug}`}><span>Próximo projeto</span><strong>{next.name} <ArrowRight size={24} /></strong></Link>
     <ContactCta />
   </main><SiteFooter /></>;

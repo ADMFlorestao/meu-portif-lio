@@ -138,3 +138,21 @@
 .header-cta,.mobile-menu a,.orbit-details>a,.footer-links{font-size:1rem}
 .orbit-details>a,.footer-links a{display:inline-flex;align-items:center;min-height:44px}
 .footer-links{flex-wrap:wrap}
+
+/* Project images share one compact gallery rather than extending the page. */
+.project-gallery figure{margin:0}
+.project-gallery-stage{position:relative;height:clamp(240px,42vw,520px);overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.project-gallery-stage img{object-fit:contain}
+.project-gallery figcaption{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:14px;color:var(--muted);font-size:.95rem}
+.project-gallery figcaption>span{min-width:0;max-width:68ch}
+.project-gallery-count{display:block;margin-top:4px;font-size:.85rem;font-variant-numeric:tabular-nums}
+.project-gallery figcaption a{display:inline-flex;align-items:center;gap:8px;min-height:44px;flex-shrink:0;color:var(--accent);font-size:1rem}
+.project-gallery-navigation{display:flex;align-items:center;gap:12px}
+.project-gallery-thumbs{display:flex;flex-wrap:wrap;gap:12px;min-width:0}
+.project-gallery-thumbs button{position:relative;display:block;width:104px;height:66px;padding:0;border:2px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg-soft);cursor:pointer}
+.project-gallery-thumbs img{object-fit:contain}
+.project-gallery-thumbs button[aria-pressed="true"]{border-color:var(--accent)}
+.gallery-arrow{display:grid;place-items:center;flex-shrink:0;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);cursor:pointer}
+.gallery-arrow:hover{border-color:var(--accent);color:var(--accent)}
+.project-gallery:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:16px}
+@media(max-width:600px){.project-gallery-stage{height:auto;aspect-ratio:16/10}.project-gallery figcaption{align-items:flex-start;flex-direction:column;gap:4px}.project-gallery-navigation{gap:8px}.project-gallery-thumbs{gap:8px}.project-gallery-thumbs button{width:68px;height:46px}}

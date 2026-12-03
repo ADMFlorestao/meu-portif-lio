@@ -23,3 +23,5 @@ Implementação atualizada em 06/11/2026. As diretrizes aprovadas abaixo são se
 - Acessibilidade presente no código: idioma `pt-BR`, rótulos de navegação e controles, textos alternativos de imagem, menu `details` e redução de movimento. A experiência em leitor de tela, teclado e dispositivos reais não foi validada nesta verificação.
 
 As imagens públicas não devem ser tratadas como aprovadas para publicação sem revisão visual. Consulte [`portfolio-assets/README.md`](../portfolio-assets/README.md) antes de selecionar capturas.
+
+- Cases: todas as capturas de cada projeto ficam em uma única galeria compacta, com miniaturas, navegação manual por setas/teclado, contador e link para abrir a imagem original. Não há capturas empilhadas abaixo do conteúdo.
