@@ -23,8 +23,8 @@ export const projects: Project[] = [
     "category": "Sistema Web Empresarial / Full Stack",
     "shortDescription": "Transforma medições físicas em informações sobre os reservatórios. O histórico e a visualização por unidade apoiam a conferência dos volumes e a identificação de diferenças que precisam de análise.",
     "overview": "Ambiente de gestão operacional para armazenamento de combustível, alimentado por medições manuais. Centraliza os dados dos reservatórios e permite acompanhar a operação sem depender de uma sonda eletrônica.",
-    "image": "/images/demos/home-2026-11/mira-2.jpg",
-    "imageAlt": "Área de trabalho do M.I.R.A.",
+    "image": "/images/demos/home-2026-11/mira-1.jpg",
+    "imageAlt": "Tela de login do M.I.R.A.",
     "technologies": [
       "React",
       "TypeScript",
@@ -44,8 +44,8 @@ export const projects: Project[] = [
     ],
     "gallery": [
       {
-        "src": "/images/demos/home-2026-11/mira-1.jpg",
-        "alt": "Tela inicial do M.I.R.A."
+        "src": "/images/demos/home-2026-11/mira-2.jpg",
+        "alt": "Área de trabalho do M.I.R.A."
       }
     ],
     "challenge": "Medições dispersas dificultam conferir volumes e acompanhar a evolução dos reservatórios entre unidades.",
@@ -77,7 +77,9 @@ export const projects: Project[] = [
         "sector": "Controle operacional",
         "benefit": "Apoia a investigação de diferenças de volume com dados consultáveis."
       }
-    ]
+    ],
+    "catalogImage": "/images/demos/home-2026-11/mira-2.jpg",
+    "catalogImageAlt": "Área de trabalho do M.I.R.A."
   },
   {
     "projectCategory": "Mobile",
@@ -93,8 +95,8 @@ export const projects: Project[] = [
     "category": "Sistema Web/Mobile personalizado",
     "shortDescription": "Concentra registros e evidências em uma experiência web e mobile. A equipe acompanha recebimentos em campo e aprovações, enquanto a administração consulta os relatórios de forma centralizada.",
     "overview": "Controle de estoque e recebimento de mercadorias, materiais e outros itens. Aproxima o registro em campo da conferência administrativa, com organização por lotes e acompanhamento dos recebimentos.",
-    "image": "/images/demos/home-2026-11/recebe-2.jpg",
-    "imageAlt": "Área de trabalho do R.E.C.E.B.E.",
+    "image": "/images/demos/home-2026-11/recebe-1.jpg",
+    "imageAlt": "Tela de login do R.E.C.E.B.E.",
     "technologies": [
       "Web responsiva",
       "Experiência mobile",
@@ -109,8 +111,8 @@ export const projects: Project[] = [
     ],
     "gallery": [
       {
-        "src": "/images/demos/home-2026-11/recebe-1.jpg",
-        "alt": "Tela inicial do R.E.C.E.B.E."
+        "src": "/images/demos/home-2026-11/recebe-2.jpg",
+        "alt": "Área de trabalho do R.E.C.E.B.E."
       }
     ],
     "challenge": "Registros espalhados entre mensagens e documentos dificultam saber o que chegou, o que depende de conferência e onde estão as evidências.",
@@ -142,7 +144,9 @@ export const projects: Project[] = [
         "sector": "Administrativo",
         "benefit": "Reúne evidências e relatórios, reduzindo a busca por informações em conversas separadas."
       }
-    ]
+    ],
+    "catalogImage": "/images/demos/home-2026-11/recebe-2.jpg",
+    "catalogImageAlt": "Área de trabalho do R.E.C.E.B.E."
   },
   {
     "projectCategory": "Documentos",
@@ -158,12 +162,12 @@ export const projects: Project[] = [
     "category": "Automação e processamento de documentos",
     "shortDescription": "Reúne o arquivo digital em um ambiente de trabalho organizado. O mapa de pastas, a busca e a guarda de documentos ajudam a manter uma estrutura comum entre empresas, áreas e equipes.",
     "overview": "Gerenciador de arquivo digital e banco de dados em nuvem. Organiza a entrada, a guarda e a localização dos documentos em uma estrutura de pastas, com acesso conforme as permissões de cada usuário.",
-    "image": "/images/demos/home-2026-11/prisma-2.jpg",
-    "imageAlt": "Área de trabalho do P.R.I.S.M.A.",
+    "image": "/images/demos/home-2026-11/prisma-1.jpg",
+    "imageAlt": "Tela de login do P.R.I.S.M.A.",
     "gallery": [
       {
-        "src": "/images/demos/home-2026-11/prisma-1.jpg",
-        "alt": "Tela inicial do P.R.I.S.M.A."
+        "src": "/images/demos/home-2026-11/prisma-2.jpg",
+        "alt": "Área de trabalho do P.R.I.S.M.A."
       },
       {
         "src": "/images/projects/prisma/busca-documentos.png",
@@ -220,7 +224,9 @@ export const projects: Project[] = [
         "sector": "Gestão administrativa",
         "benefit": "Torna o arquivo menos dependente de pastas individuais e conhecimento informal."
       }
-    ]
+    ],
+    "catalogImage": "/images/demos/home-2026-11/prisma-2.jpg",
+    "catalogImageAlt": "Área de trabalho do P.R.I.S.M.A."
   },
   {
     "projectCategory": "Automação e dados",
@@ -429,12 +435,12 @@ export const projects: Project[] = [
       "Organiza a conferência financeira",
       "Apoia a revisão das correspondências"
     ],
-    "image": "/images/demos/home-2026-11/auditors-eye-2.jpg",
-    "imageAlt": "Conferência de transações e correspondências no Auditor’s Eye",
+    "image": "/images/demos/home-2026-11/auditors-eye-1.jpg",
+    "imageAlt": "Tela de login do Auditor’s Eye",
     "gallery": [
       {
-        "src": "/images/demos/home-2026-11/auditors-eye-1.jpg",
-        "alt": "Tela de acesso ao Auditor’s Eye"
+        "src": "/images/demos/home-2026-11/auditors-eye-2.jpg",
+        "alt": "Conferência de transações e correspondências no Auditor’s Eye"
       }
     ],
     "technologies": [
@@ -480,6 +486,8 @@ export const projects: Project[] = [
         "sector": "Controle e auditoria",
         "benefit": "Facilita revisar os pares de registros ao apresentar os campos do caixa e do banco lado a lado."
       }
-    ]
+    ],
+    "catalogImage": "/images/demos/home-2026-11/auditors-eye-2.jpg",
+    "catalogImageAlt": "Conferência de transações e correspondências no Auditor’s Eye"
   }
 ];
