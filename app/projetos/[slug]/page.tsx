@@ -52,8 +52,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <div>{project.technologies.map(item => <span key={item}>{item}</span>)}</div>
       </section>
     </div>
-    {project.gallery?.map(frame => <section className="case-media case-secondary-media shell" key={frame.src}>
-      <Image src={frame.src} alt={frame.alt} fill unoptimized={frame.src.includes("home-2026-11")} sizes="(max-width: 1439px) 100vw, 1560px" />
+    {project.gallery?.map(frame => <section className="case-media case-secondary-media shell" key={frame.src} style={frame.width && frame.height ? { height: "auto", aspectRatio: `${frame.width} / ${frame.height}` } : undefined}>
+      <Image src={frame.src} alt={frame.alt} fill unoptimized={frame.src.includes("home-2026-11") || frame.src.startsWith("/images/projects/prisma/")} sizes="(max-width: 1439px) 100vw, 1560px" />
     </section>)}
     <Link className="next-project shell" href={`/projetos/${next.slug}`}><span>Próximo projeto</span><strong>{next.name} <ArrowRight size={24} /></strong></Link>
     <ContactCta />

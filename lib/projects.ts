@@ -3,7 +3,7 @@ export type Project = {
  projectCategory: ProjectCategory; usefulFor: string; benefits: string[];
  slug: string; name: string; fullName: string; category: string;
  shortDescription: string; overview: string; image: string; imageAlt: string;
- catalogImage?: string; catalogImageAlt?: string; gallery?: { src: string; alt: string }[];
+ catalogImage?: string; catalogImageAlt?: string; gallery?: { src: string; alt: string; width?: number; height?: number }[];
  technologies: string[]; capabilities: string[];
  challenge: string; dataInputs: string[]; deliverables: string[]; workflow: string[];
  sectorBenefits: { sector: string; benefit: string }[];
@@ -164,6 +164,18 @@ export const projects: Project[] = [
       {
         "src": "/images/demos/home-2026-11/prisma-1.jpg",
         "alt": "Tela inicial do P.R.I.S.M.A."
+      },
+      {
+        "src": "/images/projects/prisma/busca-documentos.png",
+        "alt": "Busca de documentos no PRISMA com filtros por empresa, tipo, funcionário e competência",
+        "width": 1743,
+        "height": 622
+      },
+      {
+        "src": "/images/projects/prisma/recursos-humanos.png",
+        "alt": "Área de Recursos Humanos do PRISMA com rotinas de holerites, admissão e desligamento",
+        "width": 1756,
+        "height": 983
       }
     ],
     "technologies": [
