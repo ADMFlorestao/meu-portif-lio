@@ -172,7 +172,7 @@ export default function OrbitShowcase() {
       }}>
       <p id="showcase-help" className="sr-only">Arraste para os lados ou use as setas do teclado para trocar de imagem. Clique ou toque na imagem central para pausar ou retomar a rotação automática.</p>
       <div className="orbit-headlines" aria-live={paused || reduced ? "polite" : "off"} aria-atomic="true">
-        {demos.map((item, index) => <Link key={item.name} href={item.href} className={`orbit-headline ${index === active ? "is-active" : ""}`} aria-hidden={index !== active} tabIndex={index === active ? 0 : -1} aria-label={`Conhecer ${item.name}: ${item.summary}`}><span className="orbit-project-name">{item.name}</span><span className="orbit-project-purpose">{item.summary}</span></Link>)}
+        {demos.map((item, index) => <Link key={item.name} href={item.href} className={`orbit-headline ${index === active ? "is-active" : ""}`} aria-hidden={index !== active} tabIndex={index === active ? 0 : -1} aria-label={`Conhecer ${item.name}: ${item.summary}`}><span className="orbit-project-purpose">{item.summary}</span></Link>)}
       </div>
       <div className="orbit-viewport" ref={viewport} tabIndex={0} role="region" aria-roledescription="carrossel" aria-label="Imagens dos sistemas" aria-describedby="showcase-help"
         onKeyDown={(event) => {

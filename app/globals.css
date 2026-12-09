@@ -196,3 +196,11 @@
 .hero-showcase .orbit-viewport{height:calc(27.5cqw + 60px);min-height:0;aspect-ratio:auto}
 @media(max-width:900px){.hero-showcase .orbit-headlines{min-height:104px}.orbit-project-purpose{font-size:1.125rem}}
 @media(max-width:600px){.hero-showcase .orbit-headlines{width:78%;min-height:100px;margin-bottom:-8px}.hero-showcase .orbit-headline{gap:6px}.orbit-project-name{font-size:.85rem}.orbit-project-purpose{font-size:1.125rem}.hero-showcase .orbit-viewport{height:calc(48.75cqw + 48px);aspect-ratio:auto}}
+
+/* A centered statement uses the same typographic voice as the main headline. */
+.hero-showcase .orbit-headlines{width:44%;min-height:112px;text-align:center;margin-bottom:8px;align-items:end}
+.hero-showcase .orbit-headline{align-items:center;color:var(--text)}
+.hero-showcase .orbit-headline:hover{color:var(--text)}
+.orbit-project-purpose{font-family:Arial,Helvetica,sans-serif;font-weight:400;font-size:clamp(1.75rem,2.6vw,2.75rem);line-height:1.04;letter-spacing:-.04em;text-wrap:balance}
+@media(max-width:900px){.hero-showcase .orbit-headlines{min-height:112px}.orbit-project-purpose{font-size:clamp(1.5rem,3.2vw,2rem)}}
+@media(max-width:600px){.hero-showcase .orbit-headlines{width:78%;min-height:104px;margin-bottom:8px}.orbit-project-purpose{font-size:1.6rem;line-height:1.08}}
