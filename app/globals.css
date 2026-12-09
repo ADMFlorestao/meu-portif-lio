@@ -186,3 +186,13 @@
 .hero-showcase{gap:32px}
 @media(max-width:600px){.orbit-headlines{min-height:76px;padding:8px;margin-bottom:0}.orbit-headline{font-size:1.125rem;max-width:30ch}.hero-showcase{gap:24px}}
 @media(prefers-reduced-motion:reduce){.orbit-headline{transition:none;transform:none}}
+
+/* Align each project caption with the active window, as one visual group. */
+.hero-showcase .orbit-showcase{container-type:inline-size;max-width:none}
+.hero-showcase .orbit-headlines{width:44%;margin:0 auto -14px;padding:0;min-height:100px;text-align:left;justify-items:stretch;align-items:end}
+.hero-showcase .orbit-headline{width:100%;max-width:none;font-size:inherit;display:flex;flex-direction:column;gap:8px;padding-bottom:0}
+.orbit-project-name{font-size:.95rem;font-weight:700;line-height:1.3;color:var(--accent);letter-spacing:.04em}
+.orbit-project-purpose{font-size:clamp(1.125rem,1.65vw,1.6rem);line-height:1.3;font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+.hero-showcase .orbit-viewport{height:calc(27.5cqw + 60px);min-height:0;aspect-ratio:auto}
+@media(max-width:900px){.hero-showcase .orbit-headlines{min-height:104px}.orbit-project-purpose{font-size:1.125rem}}
+@media(max-width:600px){.hero-showcase .orbit-headlines{width:78%;min-height:100px;margin-bottom:-8px}.hero-showcase .orbit-headline{gap:6px}.orbit-project-name{font-size:.85rem}.orbit-project-purpose{font-size:1.125rem}.hero-showcase .orbit-viewport{height:calc(48.75cqw + 48px);aspect-ratio:auto}}
