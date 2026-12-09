@@ -5,7 +5,7 @@ Projetos e cases atualizados em **30/11/2026**. Build, ESLint, rotas e revisão 
 ## IMPLEMENTADO
 
 - Stack: TypeScript/TSX, React 19, Next.js App Router, Vinext/Vite e Tailwind CSS 4; npm com `package-lock.json`.
-- Rotas: `/`, `/projetos` e `/projetos/[slug]`. A rota dinâmica gera páginas para os sete projetos atualmente definidos em [`lib/projects.ts`](../lib/projects.ts): `mira`, `recebe`, `prisma`, `isa`, `caixa-banhos`, `ranking` e `auditors-eye`. O endereço legado `analise-relatorios` redireciona para `ranking`.
+- Rotas: `/`, `/projetos` e `/projetos/[slug]`. A rota dinâmica gera páginas para os oito projetos atualmente definidos em [`lib/projects.ts`](../lib/projects.ts): `mira`, `recebe`, `prisma`, `isa`, `caixa-banhos`, `ranking` `auditors-eye` e `atende`. O endereço legado `analise-relatorios` redireciona para `ranking`.
 - Home: headline comercial, demonstrações interativas, quatro serviços e CTA de contato. A listagem de projetos fica concentrada em `/projetos`.
 - Projetos: listagem pelos nomes reais, filtro por área, resumo de finalidade, área de uso e benefícios. Cada case apresenta capturas, desafio, solução, fluxo de trabalho, dados utilizados, entregas, benefícios por setor, funcionalidades e tecnologias/competências.
 - Layout compartilhado: header, navegação desktop/mobile, CTA e footer. Estilos responsivos e preferência por movimento reduzido constam em [`app/globals.css`](../app/globals.css).

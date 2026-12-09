@@ -83,9 +83,23 @@ const demos: Demo[] = [
         "label": "Processamento de relatórios e geração de classificações"
       }
     ]
+  },
+  {
+    "name": "ATENDE",
+    "summary": "Gestão de orçamentos, ordens de serviço e pendências para acompanhar atendimentos e responsáveis técnicos.",
+    "href": "/projetos/atende",
+    "slides": [
+      {
+        "src": "/images/demos/atende/atende-1.jpg",
+        "label": "Tela de login do ATENDE"
+      },
+      {
+        "src": "/images/demos/atende/atende-2.jpg",
+        "label": "Acompanhamento de orçamentos e ordens de serviço"
+      }
+    ]
   }
 ];
-const order = [0, 1, 2, -2, -1];
 
 export default function OrbitShowcase() {
   const [active, setActive] = useState(0);
@@ -206,7 +220,8 @@ export default function OrbitShowcase() {
         }}>
         {demos.map((item, index) => {
           const relative = (index - active + demos.length) % demos.length;
-          const position = order[relative];
+          const position = relative <= 2 ? relative : relative - demos.length;
+          if (Math.abs(position) > 2) return null;
           const currentSlide = index === active ? slide : 0;
           return <button key={item.name} type="button" className={`orbit-screen orbit-position-${position === -2 ? "back-left" : position === -1 ? "left" : position === 0 ? "front" : position === 1 ? "right" : "back-right"}`} data-demo={index} onClick={() => { if (index === active) setPaused(value => !value); else select(index); }} aria-label={index === active ? `${paused ? "Retomar" : "Pausar"} rotação: ${item.name}` : `Mostrar ${item.name}`} aria-current={index === active ? "true" : undefined} tabIndex={0}>
             <span className="orbit-screen-media">

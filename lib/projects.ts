@@ -489,5 +489,73 @@ export const projects: Project[] = [
     ],
     "catalogImage": "/images/demos/home-2026-11/auditors-eye-2.jpg",
     "catalogImageAlt": "Conferência de transações e correspondências no Auditor’s Eye"
+  },
+  {
+    "slug": "atende",
+    "name": "ATENDE",
+    "fullName": "Gestão de orçamentos e ordens de serviço",
+    "projectCategory": "Sistemas web",
+    "category": "Gestão de atendimento e serviços",
+    "shortDescription": "Reúne orçamentos, ordens de serviço e pendências em uma tela de acompanhamento. A busca por cliente ou número, a identificação do técnico e a situação de cada registro facilitam a consulta da equipe.",
+    "overview": "Sistema para organizar orçamentos e ordens de serviço, acompanhando clientes, responsáveis técnicos, pendências e avaliações em um único ambiente.",
+    "usefulFor": "Empresas prestadoras de serviços, equipes de atendimento e responsáveis técnicos que precisam acompanhar os registros da operação.",
+    "benefits": [
+      "Centraliza orçamentos e ordens de serviço",
+      "Facilita consultar pendências",
+      "Dá visibilidade à situação dos atendimentos"
+    ],
+    "image": "/images/demos/atende/atende-1.jpg",
+    "imageAlt": "Tela de login do ATENDE",
+    "catalogImage": "/images/demos/atende/atende-2.jpg",
+    "catalogImageAlt": "Acompanhamento de orçamentos e ordens de serviço no ATENDE",
+    "gallery": [
+      {
+        "src": "/images/demos/atende/atende-2.jpg",
+        "alt": "ATENDE: acompanhamento por cliente, técnico, avaliação e situação"
+      }
+    ],
+    "technologies": [
+      "Aplicação web",
+      "Gestão de atendimentos",
+      "Organização de registros"
+    ],
+    "capabilities": [
+      "Consulta de orçamentos",
+      "Acompanhamento de ordens de serviço",
+      "Visualização de pendências",
+      "Busca por cliente ou número",
+      "Identificação do técnico responsável",
+      "Consulta de avaliações e atualizações"
+    ],
+    "challenge": "Orçamentos e ordens de serviço dispersos dificultam localizar o atendimento, identificar o responsável e saber quais registros precisam de atenção.",
+    "dataInputs": [
+      "Cliente e descrição do serviço",
+      "Número do orçamento ou da ordem de serviço",
+      "Técnico responsável, situação, avaliação e atualização"
+    ],
+    "deliverables": [
+      "Lista centralizada dos atendimentos",
+      "Consulta por tipo de registro e pendências",
+      "Visão da situação e do responsável por cada serviço"
+    ],
+    "workflow": [
+      "Registrar o orçamento ou a ordem de serviço com os dados do atendimento.",
+      "Consultar os registros por cliente, número ou tipo e acompanhar as pendências.",
+      "Acompanhar a situação, o técnico responsável e as avaliações registradas."
+    ],
+    "sectorBenefits": [
+      {
+        "sector": "Atendimento e comercial",
+        "benefit": "Facilita encontrar orçamentos e informar ao cliente a situação do seu atendimento."
+      },
+      {
+        "sector": "Equipe técnica",
+        "benefit": "Torna visíveis os serviços e os responsáveis, apoiando a organização das demandas."
+      },
+      {
+        "sector": "Gestão operacional",
+        "benefit": "Reúne pendências, situações e avaliações para apoiar o acompanhamento da prestação de serviços."
+      }
+    ]
   }
 ];
