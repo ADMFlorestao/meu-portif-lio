@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 type Slide = { src: string; label: string };
@@ -11,7 +10,7 @@ type Demo = { name: string; summary: string; href: string; slides: Slide[] };
 const demos: Demo[] = [
   {
     "name": "Auditor's Eye",
-    "summary": "Sistema de conciliação bancária, por meio de análise de relatórios e extratos bancários.",
+    "summary": "Conciliação bancária e conferência financeira",
     "href": "/projetos/auditors-eye",
     "slides": [
       {
@@ -26,7 +25,7 @@ const demos: Demo[] = [
   },
   {
     "name": "RECEBE",
-    "summary": "Controle de estoque e recebimento de mercadorias, materiais, entre outros.",
+    "summary": "Controle de estoque e recebimento de mercadorias",
     "href": "/projetos/recebe",
     "slides": [
       {
@@ -41,7 +40,7 @@ const demos: Demo[] = [
   },
   {
     "name": "PRISMA",
-    "summary": "Gerenciador de arquivo digital e banco de dados em nuvem.",
+    "summary": "Gestão de documentos e arquivos em nuvem",
     "href": "/projetos/prisma",
     "slides": [
       {
@@ -56,7 +55,7 @@ const demos: Demo[] = [
   },
   {
     "name": "MIRA",
-    "summary": "Ambiente de gestão operacional para armazenamento de combustível, por meio de dados adquiridos de medição manual, eliminando a necessidade de sonda eletrônica.",
+    "summary": "Gestão de armazenamento de combustível",
     "href": "/projetos/mira",
     "slides": [
       {
@@ -71,7 +70,7 @@ const demos: Demo[] = [
   },
   {
     "name": "RANKING",
-    "summary": "Classificação para equipe de vendas a partir de relatórios de vendas.",
+    "summary": "Classificação e desempenho da equipe de vendas",
     "href": "/projetos/ranking",
     "slides": [
       {
@@ -86,7 +85,7 @@ const demos: Demo[] = [
   },
   {
     "name": "ATENDE",
-    "summary": "Gestão de orçamentos, ordens de serviço e pendências para acompanhar atendimentos e responsáveis técnicos.",
+    "summary": "Gestão de atendimento e serviços",
     "href": "/projetos/atende",
     "slides": [
       {
@@ -163,7 +162,6 @@ export default function OrbitShowcase() {
       setSlide(direction > 0 ? 0 : demos[nextActive].slides.length - 1);
     }
   };
-  const demo = demos[active];
 
   return (
     <section className="orbit-showcase" aria-label="Demonstrações dos sistemas"
@@ -173,6 +171,9 @@ export default function OrbitShowcase() {
         if (!event.currentTarget.contains(event.relatedTarget) && (event.target as HTMLElement).matches(":focus-visible")) setPaused(true);
       }}>
       <p id="showcase-help" className="sr-only">Arraste para os lados ou use as setas do teclado para trocar de imagem. Clique ou toque na imagem central para pausar ou retomar a rotação automática.</p>
+      <div className="orbit-headlines" aria-live={paused || reduced ? "polite" : "off"} aria-atomic="true">
+        {demos.map((item, index) => <Link key={item.name} href={item.href} className={`orbit-headline ${index === active ? "is-active" : ""}`} aria-hidden={index !== active} tabIndex={index === active ? 0 : -1} aria-label={`Conhecer ${item.name}: ${item.summary}`}>{item.summary}</Link>)}
+      </div>
       <div className="orbit-viewport" ref={viewport} tabIndex={0} role="region" aria-roledescription="carrossel" aria-label="Imagens dos sistemas" aria-describedby="showcase-help"
         onKeyDown={(event) => {
           if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
@@ -230,10 +231,7 @@ export default function OrbitShowcase() {
           </button>;
         })}
       </div>
-      <div className="orbit-details" aria-live={paused || reduced ? "polite" : "off"} aria-atomic="true">
-        <div><p>{demo.summary}</p></div>
-        <Link href={demo.href}>{demo.href === "/projetos" ? "Explorar projetos" : "Ver projeto"} <ArrowRight size={16} /></Link>
-      </div>
+
     </section>
   );
 }

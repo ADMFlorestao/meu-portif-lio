@@ -175,3 +175,14 @@
 .hero-showcase .actions{flex-wrap:wrap;margin-top:28px}
 @media(max-width:900px){.hero-showcase{gap:40px;padding-top:24px}.hero-showcase .orbit-viewport{height:clamp(260px,48vw,400px)}.hero-showcase .hero-copy{grid-template-columns:1fr;gap:24px}.hero-showcase .hero-copy>.eyebrow{margin:0}.hero-showcase h1{grid-row:auto}.hero-showcase .hero-lead{margin:0;max-width:65ch}.hero-showcase .actions{margin-top:0}}
 @media(max-width:600px){.hero-showcase{width:calc(100% - 28px);gap:36px;padding-block:20px 56px}.hero-showcase .orbit-viewport{height:auto;aspect-ratio:16/12;margin-bottom:20px}.hero-showcase .orbit-screen{width:78%}.hero-showcase .orbit-position-left{transform:translate(-50%,-50%) translateX(-42%) scale(.7)}.hero-showcase .orbit-position-right{transform:translate(-50%,-50%) translateX(42%) scale(.7)}.hero-showcase .orbit-position-back-left{transform:translate(-50%,-50%) translateX(-58%) scale(.5)}.hero-showcase .orbit-position-back-right{transform:translate(-50%,-50%) translateX(58%) scale(.5)}.hero-showcase .orbit-details{min-height:176px;padding:16px;gap:8px}.hero-showcase h1{font-size:clamp(2rem,8vw,2.75rem)}.hero-showcase .hero-copy{gap:20px}.hero-showcase .actions{gap:20px}}
+
+/* Project purpose sits directly on the page; overlapping text layers crossfade. */
+.orbit-headlines{display:grid;align-items:center;justify-items:center;min-height:64px;padding:8px 16px;margin-bottom:8px;text-align:center}
+.orbit-headline{grid-area:1/1;max-width:56ch;color:var(--text);font-size:clamp(1.125rem,2vw,1.75rem);line-height:1.35;letter-spacing:-.02em;opacity:0;visibility:hidden;transform:translateY(8px);pointer-events:none;transition:opacity .65s ease,transform .65s ease,visibility 0s linear .65s}
+.orbit-headline.is-active{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto;transition-delay:0s}
+.orbit-headline:hover{color:var(--accent)}
+.orbit-headline:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:4px}
+.hero-showcase .orbit-viewport{margin-bottom:0}
+.hero-showcase{gap:32px}
+@media(max-width:600px){.orbit-headlines{min-height:76px;padding:8px;margin-bottom:0}.orbit-headline{font-size:1.125rem;max-width:30ch}.hero-showcase{gap:24px}}
+@media(prefers-reduced-motion:reduce){.orbit-headline{transition:none;transform:none}}
