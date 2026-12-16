@@ -557,5 +557,90 @@ export const projects: Project[] = [
         "benefit": "Reúne pendências, situações e avaliações para apoiar o acompanhamento da prestação de serviços."
       }
     ]
+  },
+  {
+    "slug": "eixo",
+    "name": "EIXO",
+    "fullName": "Gestão de serviços, custos e resultados operacionais",
+    "projectCategory": "Sistemas web",
+    "category": "Gestão de serviços e análise operacional",
+    "shortDescription": "Reúne ordens de serviço, receitas, custos diretos e tempos de execução. Permite comparar resultados por técnico e período, identificar atendimentos com prejuízo e simular orçamentos considerando deslocamento, peças e margem desejada.",
+    "overview": "Sistema de gestão de serviços para acompanhar o resultado direto de cada atendimento e da operação por unidade. Conecta ordens de serviço, equipe e simulação de orçamento em um ambiente de consulta.",
+    "usefulFor": "Empresas de manutenção e assistência técnica que precisam acompanhar custos, produtividade e resultados dos serviços.",
+    "benefits": [
+      "Evidencia custos por atendimento",
+      "Apoia a formação de orçamentos",
+      "Facilita acompanhar resultados da equipe"
+    ],
+    "image": "/images/demos/eixo/eixo-1.jpg",
+    "imageAlt": "Tela de login do EIXO",
+    "catalogImage": "/images/demos/eixo/eixo-2.png",
+    "catalogImageAlt": "Visão geral de receitas, custos e resultados dos serviços no EIXO",
+    "gallery": [
+      {
+        "src": "/images/demos/eixo/eixo-2.png",
+        "alt": "EIXO: resultado dos serviços, receita e custo e comparação por técnico"
+      },
+      {
+        "src": "/images/demos/eixo/eixo-3.png",
+        "alt": "EIXO: simulação de orçamento com execução, deslocamento, peças e margem desejada"
+      },
+      {
+        "src": "/images/demos/eixo/eixo-4.png",
+        "alt": "EIXO: consulta de ordens de serviço com custo, resultado e margem por atendimento"
+      }
+    ],
+    "technologies": [
+      "Aplicação web",
+      "Visualização de dados",
+      "Gestão de ordens de serviço",
+      "Simulação de custos"
+    ],
+    "capabilities": [
+      "Acompanhamento por unidade e período",
+      "Consulta por técnico e cliente",
+      "Comparação de receitas e custos diretos",
+      "Análise de tempos reais e sugeridos",
+      "Identificação de serviços com prejuízo",
+      "Simulação de orçamento e margem",
+      "Importação e exportação de histórico CSV"
+    ],
+    "challenge": "A receita de um atendimento, isoladamente, não mostra quanto restou após execução, deslocamento, peças e outras despesas registradas. Dados dispersos dificultam comparar serviços e preparar novos orçamentos.",
+    "dataInputs": [
+      "Receita líquida e registros de ordens de serviço",
+      "Técnico, unidade e período do atendimento",
+      "Horas de execução, tempo de trânsito e quilometragem",
+      "Custo por quilômetro, peças e outras despesas",
+      "Margem desejada para simulação"
+    ],
+    "deliverables": [
+      "Resultado direto e margem por ordem de serviço",
+      "Comparativos de receita e custo e resultado por técnico",
+      "Consulta de serviços com prejuízo e diferenças de tempo",
+      "Simulação de preço para a margem desejada"
+    ],
+    "workflow": [
+      "Registrar ou importar os atendimentos com receitas, tempos e custos.",
+      "Consultar resultados por unidade, período, técnico ou cliente.",
+      "Simular novos orçamentos e revisar os componentes de custo antes de definir o preço."
+    ],
+    "sectorBenefits": [
+      {
+        "sector": "Gestão operacional",
+        "benefit": "Facilita localizar atendimentos com resultado negativo e comparar os tempos realizados com os sugeridos."
+      },
+      {
+        "sector": "Comercial e orçamentos",
+        "benefit": "Apoia a composição do orçamento ao reunir execução, deslocamento, peças, despesas e margem pretendida."
+      },
+      {
+        "sector": "Equipe técnica",
+        "benefit": "Organiza o acompanhamento dos serviços e dos tempos por responsável."
+      },
+      {
+        "sector": "Financeiro e administração",
+        "benefit": "Torna visível o resultado direto dos serviços, considerando os custos lançados. Não equivale ao lucro líquido após todas as despesas da empresa."
+      }
+    ]
   }
 ];

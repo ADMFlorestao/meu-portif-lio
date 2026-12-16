@@ -97,6 +97,21 @@ const demos: Demo[] = [
         "label": "Acompanhamento de orçamentos e ordens de serviço"
       }
     ]
+  },
+  {
+    "name": "EIXO",
+    "summary": "Gestão de serviços, custos e resultados",
+    "href": "/projetos/eixo",
+    "slides": [
+      {
+        "src": "/images/demos/eixo/eixo-1.jpg",
+        "label": "Tela de login do EIXO"
+      },
+      {
+        "src": "/images/demos/eixo/eixo-2.png",
+        "label": "Painel de resultados dos serviços no EIXO"
+      }
+    ]
   }
 ];
 
