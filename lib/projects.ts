@@ -642,5 +642,95 @@ export const projects: Project[] = [
         "benefit": "Torna visível o resultado direto dos serviços, considerando os custos lançados. Não equivale ao lucro líquido após todas as despesas da empresa."
       }
     ]
-  }
+  },
+{
+  "slug": "elo",
+  "name": "ELO",
+  "fullName": "Relacionamento e Gestão Comercial",
+  "projectCategory": "Sistemas web",
+  "category": "CRM e acompanhamento comercial",
+  "shortDescription": "Reúne clientes, oportunidades e histórico de atendimento em um CRM demonstrativo. O funil organiza o acompanhamento comercial, enquanto a assistente Nina simula a qualificação inicial e o repasse ao vendedor. Na aplicação para pós-vendas de máquinas, permite consultar a condição informada dos equipamentos e as pendências de contato.",
+  "overview": "Ambiente de relacionamento e gestão comercial para organizar a carteira, acompanhar oportunidades e dar continuidade aos atendimentos. A demonstração apresenta o uso no pós-vendas de máquinas, peças e serviços, com dados fictícios e chatbot simulado, sem envio real de mensagens ao WhatsApp.",
+  "usefulFor": "Equipes comerciais e de pós-vendas que precisam organizar clientes, responsáveis, oportunidades e próximos contatos.",
+  "benefits": [
+    "Organiza a carteira e o funil",
+    "Facilita a continuidade do atendimento",
+    "Evidencia oportunidades e pendências"
+  ],
+  "image": "/images/demos/elo/elo-1.jpg",
+  "imageAlt": "Tela de login do ELO — Relacionamento e Gestão Comercial",
+  "catalogImage": "/images/demos/elo/elo-2.jpg",
+  "catalogImageAlt": "ELO: acompanhamento das máquinas dos clientes e pendências de contato",
+  "gallery": [
+    {
+      "src": "/images/demos/elo/elo-2.jpg",
+      "alt": "ELO: acompanhamento das máquinas dos clientes e pendências de contato"
+    },
+    {
+      "src": "/images/demos/elo/elo-3.jpg",
+      "alt": "ELO: funil de vendas com oportunidades e responsáveis"
+    },
+    {
+      "src": "/images/demos/elo/elo-4.jpg",
+      "alt": "ELO: configuração do primeiro contato simulado com a assistente Nina"
+    },
+    {
+      "src": "/images/demos/elo/elo-5.jpg",
+      "alt": "ELO: resultados comerciais por filial e vendedor"
+    }
+  ],
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Armazenamento local no navegador"
+  ],
+  "capabilities": [
+    "Cadastro e consulta de clientes",
+    "Funil de oportunidades comerciais",
+    "Filtros por filial e vendedor",
+    "Prioridades por regras explicáveis",
+    "Histórico de atendimento",
+    "Qualificação e transferência simuladas",
+    "Acompanhamento da condição informada das máquinas",
+    "Relatórios demonstrativos por filial"
+  ],
+  "challenge": "Cadastros e conversas dispersos dificultam saber quem atende cada cliente, quais oportunidades estão em andamento e quando retomar o contato. No pós-vendas, a condição informada dos equipamentos também precisa estar disponível à equipe.",
+  "dataInputs": [
+    "Cadastro de clientes, filial e vendedor responsável",
+    "Etapa comercial, valores e histórico de atendimento",
+    "Autorização e última interação de contato",
+    "Condição relatada da máquina e necessidades de peças ou serviços"
+  ],
+  "deliverables": [
+    "Carteira organizada por responsável e etapa",
+    "Visão de oportunidades e pendências de contato",
+    "Resumo da qualificação simulada para o vendedor",
+    "Consulta dos resultados registrados por filial"
+  ],
+  "workflow": [
+    "Consultar a carteira e identificar oportunidades e contatos pendentes.",
+    "Registrar o atendimento ou simular a qualificação com a assistente Nina.",
+    "Encaminhar a conversa ao vendedor e acompanhar a oportunidade no funil.",
+    "Consultar a situação informada das máquinas e os resultados comerciais registrados."
+  ],
+  "sectorBenefits": [
+    {
+      "sector": "Comercial e vendas",
+      "benefit": "Facilita visualizar oportunidades por etapa e responsável, apoiando a definição do próximo contato."
+    },
+    {
+      "sector": "Atendimento e relacionamento",
+      "benefit": "Reúne o histórico e demonstra o repasse do atendimento entre assistente e vendedor, preservando o contexto da conversa."
+    },
+    {
+      "sector": "Pós-vendas, peças e serviços",
+      "benefit": "Relaciona o cliente à condição informada da máquina e às necessidades relatadas, apoiando a preparação do atendimento humano. Não realiza diagnóstico técnico."
+    },
+    {
+      "sector": "Gestão comercial",
+      "benefit": "Permite consultar a carteira e os resultados demonstrativos por filial e vendedor. Os dados das capturas são fictícios e não representam resultados de clientes."
+    }
+  ]
+}
 ];

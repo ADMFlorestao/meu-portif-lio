@@ -112,7 +112,22 @@ const demos: Demo[] = [
         "label": "Painel de resultados dos serviços no EIXO"
       }
     ]
-  }
+  },
+{
+  "name": "ELO",
+  "summary": "Relacionamento e gestão comercial",
+  "href": "/projetos/elo",
+  "slides": [
+    {
+      "src": "/images/demos/elo/elo-1.jpg",
+      "label": "Tela de login do ELO — Relacionamento e Gestão Comercial"
+    },
+    {
+      "src": "/images/demos/elo/elo-2.jpg",
+      "label": "ELO: acompanhamento das máquinas dos clientes e pendências de contato"
+    }
+  ]
+}
 ];
 
 export default function OrbitShowcase() {
